@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telecom NOC Incident & SLA Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📡 Telecom NOC Incident & SLA Portal</h1>
+    <span id="api-status" class="badge">Connecting...</span>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Log New Network Incident</h2>
+      <form id="ticket-form">
+        <select id="site_id" required>
+          <option value="MBR-014">MBR-014 — Mbarara Hill Relay (Microwave)</option>
+          <option value="KLA-001">KLA-001 — Kololo Core Hub (Fiber)</option>
+        </select>
+        <select id="severity" required>
+          <option value="CRITICAL">CRITICAL</option>
+          <option value="MAJOR">MAJOR</option>
+          <option value="MINOR">MINOR</option>
+        </select>
+        <input type="text" id="summary" placeholder="Describe outage or RSL drop..." required />
+        <button type="submit">Log Incident</button>
+      </form>
+      <p id="form-msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Active & Historical Incidents</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Site</th><th>Region</th><th>Link</th><th>Severity</th><th>Status</th><th>Summary</th></tr>
+        </thead>
+        <tbody id="tickets-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

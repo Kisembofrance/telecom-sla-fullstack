@@ -1,0 +1,19 @@
+* { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: #f1f5f9; color: #0f172a; }
+header { background: #0f172a; color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+header h1 { margin: 0; font-size: 1.25rem; }
+.badge { background: #10b981; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+.container { max-width: 1050px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1.5rem; }
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h2 { margin-top: 0; font-size: 1.1rem; color: #1e293b; }
+form { display: grid; grid-template-columns: 1.5fr 1fr 2fr auto; gap: 0.75rem; }
+select, input, button { padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; }
+button { background: #0284c7; color: #fff; border: none; font-weight: 600; cursor: pointer; }
+button:hover { background: #0369a1; }
+table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+th { background: #f8fafc; color: #475569; }
+.sev-CRITICAL { color: #dc2626; font-weight: 700; }
+.sev-MAJOR { color: #d97706; font-weight: 700; }
+.sev-MINOR { color: #2563eb; font-weight: 600; }
+@media (max-width: 768px) { form { grid-template-columns: 1fr; } }
